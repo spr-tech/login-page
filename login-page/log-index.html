@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hashrails login page</title>
+  <link rel="stylesheet" href="./log-style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+ <section class="main">
+    <div class="container page-1" id="page-1">
+      <div class="logo-container">
+        <div class="logo-part">
+        <img src="./images/logo-rel.png" alt="Hashrails-logo">
+      </div>
+      </div>
+    
+
+      <div class="content-part">
+        <div class="content Register-page">
+          <form action="">
+            <label for="name">Name</label>
+            <div class="spec-input">
+              <i class="fa fa-user"></i>
+              <input type="text" placeholder="Name" id="name-input">
+            </div>
+           
+
+            <label for="">Email</label>
+            <div class="spec-input">
+              <i class="fa fa-envelope"></i>
+              <input type="email" placeholder="Email" id="email-input">
+            </div>
+         
+
+            <label for="">Password</label>
+            <div class="spec-input">
+              <i class="fa fa-lock"></i>
+              <input type="password" placeholder="Password" id="password-input">
+              <i class="fa fa-eye" data-target="password-input" id="eye"></i>
+            </div>
+        
+
+            <label for="">Re-enter Password</label>
+            <div class="spec-input" id="spec-input">
+              <i class="fa fa-lock"></i>
+              <input type="password" placeholder="Password" id="confirm-pass-input">
+              <i class="fa fa-eye" data-target="confirm-pass-input" id="eye"></i>
+            </div>
+
+             <span id="error" class="error"></span>
+            <button id="sign-up-but">Sign up</button>
+            <span>Already have an account? <a href="#" id="to-login">Sign in</a></span>
+          </form>
+        </div>
+      </div>
+   </div>
+
+    <div class="container page-2" id="page-2"> 
+      <div class="logo-container">
+        <div class="logo-part">
+          <img src="./images/logo-rel.png" alt="Hashrails-logo">
+        </div>
+      </div>
+
+    
+      <div class="content-part ">
+        <div class="content log-in_page">
+          <h1>Hello Again!</h1>
+          <p>Welcome Back</p>
+          <form action="">
+            <div class="spec-input">
+              <i class="fa fa-envelope"></i>
+              <input type="email" placeholder="Email" id="mail-input">
+            </div>
+            
+            <div class="spec-input">
+              <i class="fa fa-lock"></i>
+              <input type="password" placeholder="Password"  id="pass-input"   >
+              <i class="fa fa-eye" id="eye-2" data-target="password-input"></i>
+            </div>
+              <span class="error" id="erro"></span>
+            <button id="log-in">Log In</button>
+            <span>Don't have an account? <a href="#" id="to-register">Register</a></span>
+          </form>
+        </div> 
+      </div>
+    </div>
+
+  </section>
+
+  <script src="./log-script.js"></script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+*{
+  margin:0;
+  padding:0;
+}
+:root {
+  /* 🌱 Brand Colors */
+  --color-primary: #00B686; /* main teal logo background */
+  --color-secondary: #38E27D; /* bright lime for “hash” */
+  --color-accent: #5EF3A9; /* soft green accent */
+  --color-text-light: #B4B8BB; /* tagline text */
+  --color-white: #FFFFFF;
+
+  /* 🌌 Backgrounds & Surfaces */
+  --color-bg-dark: #06171A; /* primary background */
+  --color-bg-deep: #0A2E1E; /* dark gradient base */
+  --color-bg-accent: #0C663A; /* top-right highlight */
+  --color-grid-line: rgba(10, 80, 50, 0.2); /* faint grid */
+
+  /* ✨ UI Elements */
+  --color-input-bg: #0B1E20;
+  --color-input-border: #0F302A;
+  --color-button-bg: linear-gradient(90deg, #00B686 0%, #38E27D 100%);
+  --color-button-hover: linear-gradient(90deg, #38E27D 0%, #5EF3A9 100%);
+  --color-button-text: #FFFFFF;
+
+  /* 🧩 Typography */
+  --font-family-primary: 'Poppins', 'Inter', 'Segoe UI', sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* 🌈 Shadows & Radii */
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.25);
+  --radius-lg: 12px;
+  --radius-md: 8px;
+}
+
+
+body{
+  background-image: 
+  url(./images/download.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100svh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /* background: linear-gradient(135d eg, #0A2E1E 0%, #06171A 50%, #0C663A 100%); */
+  
+}
+
+.main{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container{
+  width: 70%;
+  height: 30rem;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  border-radius: 10px;
+  box-shadow: var(--shadow-soft);
+}
+.page-2{
+  display: none;
+} 
+
+.logo-container {
+background-color: black;
+width: 50%;
+height: 100%;
+align-content: center;
+
+border-top: 1px solid;
+border-bottom: 1px solid;
+border-left: 1px solid;
+
+/* Faint gradient border */
+border-image: linear-gradient(
+  90deg,
+  rgba(0, 255, 204, 1),  
+  rgba(0, 255, 204, 0.1)
+) 1;
+
+box-shadow: 
+  0 0 10px rgba(0, 255, 204, 0.3),   
+  0 0 20px rgba(0, 255, 204, 0.1);   
+}
+
+.logo-part{
+ display: flex;
+ justify-content: center;
+}
+
+img{
+  width: 70%;
+  text-align: center;
+  object-fit: cover;
+}
+
+
+.content-part{
+  width: 50%;
+  background-color: #0a282d;
+  height: 100%;
+  z-index:1;
+  display: flex;
+  justify-content: center;
+  color:white;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.content{
+ width: 50%;
+ align-content: center;
+ animation: pop-up 1.1s ease-in;
+}
+
+@keyframes pop-up {
+  0%{
+    opacity: 0;
+  }
+
+  100%{
+    opacity: 1;
+  }
+}
+
+
+form {
+  display: flex;
+  flex-direction: column;  
+} 
+
+label{
+  margin-bottom:10px;
+  padding: 0;
+}
+
+input{
+  border:none;
+  outline: none;
+  width: 75%;
+}
+
+
+
+.spec-input .fa{
+  color:blue;
+  color:var(--color-text-light);
+}
+
+.spec-input{
+ background-color: white;
+ padding: 10px ;
+ border-radius: 5px;
+ margin-bottom: 20px;
+}
+
+.spec-input:hover{
+ border: 2px solid #0be160;
+}
+
+::placeholder{
+  padding-left: 10px;
+}
+
+button{
+  background-image: linear-gradient(to right,  rgba(0, 255, 204, 1), rgba(12, 139, 27, 0.679) );
+  background-image: linear-gradient(toright,);
+  color:white;
+  padding: 10px 0;
+  outline: none;
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+button:hover{
+  background:var(--color-button-hover) ;
+}
+
+a{
+ text-decoration: none; 
+}
+
+a:visited{
+  color:#0be160;
+}
+
+.error{
+  color:red;
+  font-size: 1rem;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+
+/* 🌐 Tablet screens and below */
+@media screen and (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    width: 90%;
+    height: auto;
+  }
+
+  .logo-container,
+  .content-part {
+    width: 100%;
+    height: auto;
+    border: none;
+    border-radius: 0;
+  }
+
+  .logo-container {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  }
+
+  .content-part {
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+  }
+
+  img {
+    width: 60%;
+    margin: 20px auto;
+  }
+
+  .content {
+    width: 900%;
+    padding:20px 0;
+  }
+
+  input{
+    width: 85%;
+  }
+}
+
+/* 📱 Mobile screens */
+@media screen and (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  .container {
+    width: 80%;
+  }
+
+  .content {
+    width: 90%;
+    font-size: 0.9rem;
+  }
+
+  button {
+    padding: 8px 0;
+    font-size: 0.9rem;
+  }
+
+    input{
+    width: 90%;
+  }
+}
